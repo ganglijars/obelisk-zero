@@ -26,19 +26,35 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
     <td>Five guns and a fire axe</td>
   </tr>
   <tr>
-    <td><img src="img/genex.png" alt="Genex Tower in Belgrade, with violet growth on the concrete"></td>
-    <td><img src="img/kosmaj.png" alt="The Kosmaj monument, tall concrete fins on a hill among pines"></td>
+    <td><img src="img/genex.png" alt="The two towers of Genex with violet growth on the concrete, on a cracked square between empty apartment blocks"></td>
+    <td><img src="img/gas_station.png" alt="A gas station with a rusted roof over its pumps, beside a road and a kiosk"></td>
   </tr>
   <tr>
     <td>Genex Tower, Belgrade</td>
-    <td>The monument on Kosmaj</td>
+    <td>The gas station below Genex</td>
   </tr>
   <tr>
+    <td><img src="img/kosmaj.png" alt="The Kosmaj monument, tall concrete fins on a hill among pines"></td>
+    <td><img src="img/house.png" alt="A concrete house whose upper floor juts out over the ground floor, among pines by a road"></td>
+  </tr>
+  <tr>
+    <td>The monument on Kosmaj</td>
+    <td>A house on the road to Kosmaj</td>
+  </tr>
+  <tr>
+    <td><img src="img/sutjeska.png" alt="The broken concrete wings of the Sutjeska monument, with an abandoned hotel behind them"></td>
     <td><img src="img/night.png" alt="Zombies on a playground between apartment blocks at night, with warnings for hunger, exhaustion and fever"></td>
+  </tr>
+  <tr>
+    <td>The empty hotel at Sutjeska</td>
+    <td>Out too late</td>
+  </tr>
+  <tr>
+    <td><img src="img/crafting.png" alt="The workbench screen: six recipes, and what a medkit needs"></td>
     <td><img src="img/map.png" alt="The map, with roads drawn like the lines of an underground railway"></td>
   </tr>
   <tr>
-    <td>Out too late</td>
+    <td>The workbench in the bunker</td>
     <td>The road map, drawn like a metro plan</td>
   </tr>
 </table>
@@ -46,11 +62,12 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
 ## In the game so far
 
 - **A new land in every world.** City, villages, factories and pine hills, with the area around the bunker laid out by hand.
-- **Real places.** Yugoslav monuments and concrete landmarks, among them Genex Tower, Kosmaj and Sutjeska. Some are memorials, where nobody fights and nothing is looted.
+- **Real places.** Yugoslav monuments and concrete landmarks, among them Genex Tower, Kosmaj and Sutjeska. Four have buildings around them to explore. Some are memorials, where nobody fights and nothing is looted.
 - **Guns.** Pistol, submachine gun, rifle, sniper rifle and shotgun. You can carry two long guns and one handgun.
 - **Close combat.** Crowbar, bat, knife or axe. Five zombies at once is about the limit.
 - **Wounds that matter.** Bleeding, infected bites, and a fever that antibiotics stop only if you take them in time.
 - **A bunker to come back to.** Beds, running water and a stash that grows as you do.
+- **Crafting.** A workbench for bandages, nails, a nail bat, a spear and a medkit.
 - **Day and night,** hunger, thirst and sleep.
 - **Playing together.** Two to four players. One can stay in the bunker while another is outside, and a friend can help you up if you go down.
 - **A price for dying.** Your things stay in a bag where you fell.
