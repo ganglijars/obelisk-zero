@@ -18,12 +18,36 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
     <td>Shots carry far, and the dead can hear</td>
   </tr>
   <tr>
-    <td><img src="img/equip.png" alt="The bag with two long guns, a pistol, a crowbar and their ammunition"></td>
+    <td><img src="img/equip.png" alt="The inventory: a helmet, an army vest and a rucksack on the body, a machine gun, a rebuilt rifle, a pistol, a club, a shield and a Molotov, and the things in the pockets and the pack"></td>
     <td><img src="img/guns_hands.png" alt="The same survivor six times, holding five different guns and a fire axe"></td>
   </tr>
   <tr>
-    <td>Everything you carry has a weight</td>
+    <td>Everything you carry takes up room and has a weight</td>
     <td>Five guns and a fire axe</td>
+  </tr>
+  <tr>
+    <td><img src="img/item_guns.png" alt="Pixel-art icons of thirteen guns, a bow, an arrow, a rifle scope, a bayonet, a knife and a club"></td>
+    <td><img src="img/item_gear.png" alt="Pixel-art icons of five bags, coats, hats, a chain hood and vest, a helmet, an army vest, two shields and things to throw"></td>
+  </tr>
+  <tr>
+    <td>Guns as you find them, and as you rebuild them at the bench</td>
+    <td>Bags, clothes, armour, shields and things to throw</td>
+  </tr>
+  <tr>
+    <td><img src="img/item_shield.png" alt="By day in front of the bunker, the player holds a tall army shield against three zombies"></td>
+    <td><img src="img/item_m53.png" alt="At night the player fires a machine gun at zombies beside a burning patch of ground"></td>
+  </tr>
+  <tr>
+    <td>A shield takes most of a blow, but only from the front</td>
+    <td>The M53 machine gun. Everybody hears it</td>
+  </tr>
+  <tr>
+    <td><img src="img/item_fire.png" alt="A burning patch of ground lights the yard in front of the bunker at night"></td>
+    <td><img src="img/item_blast.png" alt="At night a grenade goes off among zombies, with bright rings around the blast"></td>
+  </tr>
+  <tr>
+    <td>A Molotov burns for eight seconds, with everybody on it</td>
+    <td>A hand grenade, three seconds later</td>
   </tr>
   <tr>
     <td><img src="img/genex.png" alt="The two towers of Genex with violet growth on the concrete, on a cracked square between empty apartment blocks"></td>
@@ -50,7 +74,7 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
     <td>Out too late</td>
   </tr>
   <tr>
-    <td><img src="img/crafting.png" alt="The workbench screen: six recipes, and what a medkit needs"></td>
+    <td><img src="img/crafting.png" alt="The workbench screen: recipes for clothes and bags, what a ranger coat needs, and where it will go"></td>
     <td><img src="img/map.png" alt="The map, with roads drawn like the lines of an underground railway"></td>
   </tr>
   <tr>
@@ -63,11 +87,13 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
 
 - **A new land in every world.** City, villages, factories and pine hills, with the area around the bunker laid out by hand.
 - **Real places.** Yugoslav monuments and concrete landmarks, among them Genex Tower, Kosmaj and Sutjeska. Four have buildings around them to explore. Some are memorials, where nobody fights and nothing is looted.
-- **Guns.** Pistol, submachine gun, rifle, sniper rifle and shotgun. You can carry two long guns and one handgun.
-- **Close combat.** Crowbar, bat, knife or axe. Five zombies at once is about the limit.
+- **Four tiers.** From things sewn and hammered together at home to army gear that is hard to find.
+- **Guns.** Pistol, submachine gun, rifle, sniper rifle, shotgun, marksman rifle and machine gun, and a bow whose arrows you can pick up again. Five of them can be rebuilt, and some take a bayonet or a scope.
+- **Shields and things to throw.** A shield of planks or of steel, Molotovs and hand grenades.
+- **Close combat.** Crowbar, club, bat, knife or axe. Five zombies at once is about the limit.
 - **Wounds that matter.** Bleeding, infected bites, and a fever that antibiotics stop only if you take them in time.
 - **A bunker to come back to.** Beds, running water and a stash that grows as you do.
-- **Crafting.** A workbench for bandages, nails, a nail bat, a spear and a medkit.
+- **Crafting.** A workbench for bandages, nails, a nail bat, a spear, a medkit, packs, clothes and armour.
 - **Day and night,** hunger, thirst and sleep.
 - **Playing together.** Two to four players. One can stay in the bunker while another is outside, and a friend can help you up if you go down.
 - **A price for dying.** Your things stay in a bag where you fell.
