@@ -4,11 +4,25 @@
 
 # Obelisk Zero
 
-An isometric pixel-art survival game set in the Balkans, 35 years after the bombs. You live in a bunker, go out for food, medicine and ammunition, and try to get home before dark. Alone or with up to three friends.
+An isometric pixel-art survival game set in the Balkans, 35 years after the bombs. You wake up outside, hurt and with no memory, and look for a door you half remember. Behind it is a bunker. From there you go out for food, medicine and ammunition, and try to get home before dark. Alone or with up to three friends.
 
 **In development.** Made by one person in Godot 4.8. There is no download yet, and this repository holds only this page and the pictures.
 
 <table>
+  <tr>
+    <td colspan="2"><img src="img/wake.png" alt="A field by a road, by day: the player lies on the ground beside a wrecked tractor, with little health and an almost empty pack"></td>
+  </tr>
+  <tr>
+    <td colspan="2">You wake up outside, hurt, and remember nothing</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/thought_bus.png" alt="The player beside a wrecked red bus, with a paper cloud above them. Uncle says: Eleven of us went to the sea in one of these. Twelve came back."></td>
+    <td width="50%"><img src="img/thought_night.png" alt="At night on an empty square, a cloud above the player. Memory says: There were so many windows here at night. You knew which one was yours."></td>
+  </tr>
+  <tr>
+    <td>Now and then a part of you has something to say</td>
+    <td>Memory nearly remembers</td>
+  </tr>
   <tr>
     <td width="50%"><img src="img/crossroads.png" alt="A village road with a kiosk, a wrecked red bus, a bus shelter and a clinic"></td>
     <td width="50%"><img src="img/fight.png" alt="The player fires a rifle at a group of zombies in a factory yard"></td>
@@ -85,6 +99,8 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
 
 ## In the game so far
 
+- **A beginning without a memory.** You start outside with a crowbar and one bandage, and signs on the way lead to the door.
+- **Thoughts.** Your stomach, nerves, hands, back, an uncle and your memory comment on what happens, dry and sometimes tender. You can turn them down or off.
 - **A new land in every world.** City, villages, factories and pine hills, with the area around the bunker laid out by hand.
 - **Real places.** Yugoslav monuments and concrete landmarks, among them Genex Tower, Kosmaj and Sutjeska. Four have buildings around them to explore. Some are memorials, where nobody fights and nothing is looted.
 - **Four tiers.** From things sewn and hammered together at home to army gear that is hard to find.
