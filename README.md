@@ -10,10 +10,26 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
 
 <table>
   <tr>
-    <td colspan="2"><img src="img/wake.png" alt="A field by a road, by day: the player lies on the ground beside a wrecked tractor, with little health and an almost empty pack"></td>
+    <td width="50%"><img src="img/map.png" alt="The map screen: the land as an isometric model with city, factories, pine hills and water, coloured roads from the bunker, and small models of the monuments"></td>
+    <td width="50%"><img src="img/map_close.png" alt="The same map from close up: the road to Kosmaj between white rocks and pines, with houses and fields below"></td>
   </tr>
   <tr>
-    <td colspan="2">You wake up outside, hurt, and remember nothing</td>
+    <td>The whole land, as a model on the table</td>
+    <td>The same map from close up</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="img/maps.png" alt="Twelve small maps side by side. In each one the regions, monuments and roads lie elsewhere"></td>
+  </tr>
+  <tr>
+    <td colspan="2">Twelve seeds, twelve lands. The red square is the bunker</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/new_game.png" alt="The new game page with a field for the seed. Obelisk Zero is typed in"></td>
+    <td width="50%"><img src="img/wake.png" alt="A field by a road, by day: the player lies on the ground beside a wrecked tractor, with little health and an almost empty pack"></td>
+  </tr>
+  <tr>
+    <td>Type any word, and a friend who types the same gets the same land</td>
+    <td>You wake up outside, hurt, and remember nothing</td>
   </tr>
   <tr>
     <td width="50%"><img src="img/thought_bus.png" alt="The player beside a wrecked red bus, with a paper cloud above them. Uncle says: Eleven of us went to the sea in one of these. Twelve came back."></td>
@@ -159,19 +175,14 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
     <td>Out too late</td>
     <td>The workbench in the bunker</td>
   </tr>
-  <tr>
-    <td colspan="2"><img src="img/map.png" alt="The map of the whole land: five coloured lines run from the bunker to nine places"></td>
-  </tr>
-  <tr>
-    <td colspan="2">The whole land, drawn like a metro plan</td>
-  </tr>
 </table>
 
 ## In the game so far
 
 - **A beginning without a memory.** You start outside with a crowbar and one bandage, and signs on the way lead to the door.
 - **Thoughts.** Your stomach, nerves, hands, back, an uncle and your memory comment on what happens, dry and sometimes tender. You can turn them down or off.
-- **A new land in every world.** City, villages, factories and pine hills, with the area around the bunker laid out by hand.
+- **A new land in every world.** Your seed decides where city, villages, factories, pine hills, monuments and roads lie. Only the area around the bunker is laid out by hand.
+- **A map to look at.** Zoom from the whole land down to single houses, with coloured roads and models of the monuments.
 - **Real places.** Yugoslav monuments and concrete landmarks, among them Genex Tower, Kosmaj and Sutjeska. Most have buildings around them to explore. Some are memorials, where nobody fights and nothing is looted.
 - **Long roads.** Farms, chapels and checkpoints to stop at on the way, and wells to drink from.
 - **Things to find on the way.** Cars, buses, army trucks, tents and lost luggage can be searched, and fill up again after some days.
