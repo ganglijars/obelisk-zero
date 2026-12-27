@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/menu.png" alt="Obelisk Zero start menu: a rusting obelisk at night beside a lit bunker door" width="100%">
+  <img src="img/menu.webp" alt="Obelisk Zero start menu: a rusting obelisk at night beside a lit bunker door" width="100%">
 </p>
 
 # Obelisk Zero
@@ -10,8 +10,96 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
 
 <table>
   <tr>
-    <td width="50%"><img src="img/map.png" alt="The map screen: the land as an isometric model with city, factories, pine hills and water, coloured roads from the bunker, and small models of the monuments"></td>
-    <td width="50%"><img src="img/map_close.png" alt="The same map from close up: the road to Kosmaj between white rocks and pines, with houses and fields below"></td>
+    <td width="50%"><img src="img/fort_day.webp" alt="By day the player stands inside walls of planks and sheet metal in front of the concrete bunker, with sandbags outside"></td>
+    <td width="50%"><img src="img/fort_night.webp" alt="At night a crowd of zombies stands outside the walls while the player waits in the light of the bunker"></td>
+  </tr>
+  <tr>
+    <td>Walls, a gate and sandbags around the bunker door</td>
+    <td>If there is no way round, the dead break through</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/salvage.webp" alt="The player beside a rusted white car on a playground, with the prompt to search it or take it apart"></td>
+    <td width="50%"><img src="img/forge_room.webp" alt="The bunker room with beds, a lit forge, benches, a steel door and lockers"></td>
+  </tr>
+  <tr>
+    <td>A wreck can be searched, or taken apart for scrap metal</td>
+    <td>The forge in the bunker, once you have repaired it</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/fight_night.webp" alt="At night the player fires a rifle at zombies beside a burning patch of road, which lights the houses around it"></td>
+    <td width="50%"><img src="img/crowd.webp" alt="By day thirty zombies close in on the player at a crossroads with a kiosk and a wrecked red bus"></td>
+  </tr>
+  <tr>
+    <td>Shots carry far, and the dead can hear</td>
+    <td>Five at once is about the limit. This is thirty</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/creatures.webp" alt="Eight creatures side by side: Upir, Vukodlak, Drekavac, Lampir, Strzyga, Mora, Ala and Karakondžula"></td>
+    <td width="50%"><img src="img/guns_hands.webp" alt="The same survivor eight times, holding seven different guns and a bow"></td>
+  </tr>
+  <tr>
+    <td>Upir, Vukodlak, Drekavac and Lampir. Below: Strzyga, Mora, Ala and Karakondžula</td>
+    <td>Seven guns and a bow</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/street.webp" alt="A village street with a ruined house, a well, a kiosk and a white car on the road"></td>
+    <td width="50%"><img src="img/crossroads_night.webp" alt="A crossroads at night with a kiosk, a wrecked red bus and a clinic. One lamp still burns"></td>
+  </tr>
+  <tr>
+    <td>The street outside the bunker</td>
+    <td>One lamp still burns at the crossroads</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/house.webp" alt="A village house seen from above with its roof open, showing the rooms, cupboards and straw on the floor"></td>
+    <td width="50%"><img src="img/gas_station.webp" alt="A gas station with a rusted roof over its pumps, beside a road"></td>
+  </tr>
+  <tr>
+    <td>Walls and roof open up when you step inside</td>
+    <td>A gas station</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/genex.webp" alt="The two towers of Genex with violet growth on the concrete, beside a stepped apartment block"></td>
+    <td width="50%"><img src="img/rudo.webp" alt="Three tall stepped apartment towers standing around a dark square"></td>
+  </tr>
+  <tr>
+    <td>Genex Tower, Belgrade</td>
+    <td>Eastern City Gate, Belgrade</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/kosmaj.webp" alt="The Kosmaj monument, tall concrete fins on a hill among pines and snow"></td>
+    <td width="50%"><img src="img/sutjeska.webp" alt="The broken concrete wings of the Sutjeska monument on bare rock"></td>
+  </tr>
+  <tr>
+    <td>The monument on Kosmaj</td>
+    <td>The monument at Sutjeska</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/kolasin.webp" alt="The Memorial House in Kolašin, a row of sharp concrete roofs on a cracked square"></td>
+    <td width="50%"><img src="img/barutana.webp" alt="The Barutana monument, a bundle of tall concrete blades above curved steps"></td>
+  </tr>
+  <tr>
+    <td>The Memorial House in Kolašin</td>
+    <td>The monument at Barutana</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/avala.webp" alt="The top of the Avala tower with its red and white mast, among pines and snow"></td>
+    <td width="50%"><img src="img/cantilever.webp" alt="A concrete house whose upper floor juts out over the ground floor, among pines"></td>
+  </tr>
+  <tr>
+    <td>Avala Tower, near Belgrade</td>
+    <td>A house in the pine hills</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/bubanj.webp" alt="The Bubanj memorial, three concrete fists in a dark field"></td>
+    <td width="50%"><img src="img/trebjesa.webp" alt="The Trebjesa memorial, a great stone wheel on a round base"></td>
+  </tr>
+  <tr>
+    <td>Bubanj, a memorial. Nobody fights here</td>
+    <td>Trebjesa, a memorial too</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/map.webp" alt="The map screen: the land as an isometric model with city, factories, pine hills and water, and coloured roads from the bunker"></td>
+    <td width="50%"><img src="img/map_close.webp" alt="The same map from close up: a road between white rocks and pines, with houses and fields below"></td>
   </tr>
   <tr>
     <td>The whole land, as a model on the table</td>
@@ -24,156 +112,20 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
     <td colspan="2">Twelve seeds, twelve lands. The red square is the bunker</td>
   </tr>
   <tr>
-    <td width="50%"><img src="img/new_game.png" alt="The new game page with a field for the seed. Obelisk Zero is typed in"></td>
-    <td width="50%"><img src="img/wake.png" alt="A field by a road, by day: the player lies on the ground beside a wrecked tractor, with little health and an almost empty pack"></td>
+    <td width="50%"><img src="img/new_game.webp" alt="The new game page with a field for the seed"></td>
+    <td width="50%"><img src="img/thought.webp" alt="The player at the crossroads with a paper cloud above them. Stomach says: There is an old sandwich under that seat. I can feel it."></td>
   </tr>
   <tr>
     <td>Type any word, and a friend who types the same gets the same land</td>
-    <td>You wake up outside, hurt, and remember nothing</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/thought_bus.png" alt="The player beside a wrecked red bus, with a paper cloud above them. Uncle says: Eleven of us went to the sea in one of these. Twelve came back."></td>
-    <td width="50%"><img src="img/thought_night.png" alt="At night on an empty square, a cloud above the player. Memory says: There were so many windows here at night. You knew which one was yours."></td>
-  </tr>
-  <tr>
     <td>Now and then a part of you has something to say</td>
-    <td>Memory nearly remembers</td>
   </tr>
   <tr>
-    <td width="50%"><img src="img/fort_day.png" alt="By day the player stands inside walls of planks and sheet metal in front of the bunker, with gates, sandbags and spikes"></td>
-    <td width="50%"><img src="img/fort_night.png" alt="At night a group of zombies stands outside the walls while the player waits inside, in front of the bunker"></td>
-  </tr>
-  <tr>
-    <td>Walls, gates, sandbags and spikes around the bunker door</td>
-    <td>If there is no way round, the dead break through</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/salvage.png" alt="The player beside a rusted white car with a thin yellow line around it and the prompt to search it or take it apart"></td>
-    <td width="50%"><img src="img/forge.png" alt="The forge screen: nails, Rebro, barbed wire, metal sheets and iron ingots"></td>
-  </tr>
-  <tr>
-    <td>A wreck can be taken apart for scrap metal</td>
-    <td>The forge, once you have repaired it</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/crossroads.png" alt="A village road with a kiosk, a wrecked red bus, a bus shelter and a clinic"></td>
-    <td width="50%"><img src="img/fight.png" alt="The player fires a rifle at a group of zombies in a factory yard"></td>
-  </tr>
-  <tr>
-    <td>The crossroads outside the bunker</td>
-    <td>Shots carry far, and the dead can hear</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/equip.png" alt="The inventory: a helmet, an army vest and a rucksack on the body, a machine gun, a rebuilt rifle, a pistol, a club, a shield and a Molotov, and the things in the pockets and the pack"></td>
-    <td width="50%"><img src="img/guns_hands.png" alt="The same survivor six times, holding five different guns and a fire axe"></td>
+    <td width="50%"><img src="img/equip.webp" alt="The inventory: the survivor with a rucksack, a rifle, a pistol and a crowbar, and the things in the pockets and the bag"></td>
+    <td width="50%"><img src="img/forge.webp" alt="The forge screen: nails, Rebro, barbed wire, metal sheets and iron ingots"></td>
   </tr>
   <tr>
     <td>Everything you carry takes up room and has a weight</td>
-    <td>Five guns and a fire axe</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/item_guns.png" alt="Pixel-art icons of thirteen guns, a bow, an arrow, a rifle scope, a bayonet, a knife and a club"></td>
-    <td width="50%"><img src="img/item_gear.png" alt="Pixel-art icons of five bags, coats, hats, a chain hood and vest, a helmet, an army vest, two shields and things to throw"></td>
-  </tr>
-  <tr>
-    <td>Guns as you find them, and as you rebuild them at the bench</td>
-    <td>Bags, clothes, armour, shields and things to throw</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/item_shield.png" alt="By day in front of the bunker, the player holds a tall army shield against three zombies"></td>
-    <td width="50%"><img src="img/item_m53.png" alt="At night the player fires a machine gun at zombies beside a burning patch of ground"></td>
-  </tr>
-  <tr>
-    <td>A shield takes most of a blow, but only from the front</td>
-    <td>The M53 machine gun. Everybody hears it</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/item_fire.png" alt="A burning patch of ground lights the yard in front of the bunker at night"></td>
-    <td width="50%"><img src="img/item_blast.png" alt="At night a grenade goes off among zombies, with bright rings around the blast"></td>
-  </tr>
-  <tr>
-    <td>A Molotov burns for eight seconds, with everybody on it</td>
-    <td>A hand grenade, three seconds later</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/loot_bus.png" alt="By day the player stands beside a wrecked red bus with a thin yellow line around it and the prompt to search it"></td>
-    <td width="50%"><img src="img/loot_truck.png" alt="At night the player stands beside an army truck at an abandoned checkpoint, with the prompt to search it"></td>
-  </tr>
-  <tr>
-    <td>Buses, cars and luggage along the road can be searched</td>
-    <td>An army truck at an old checkpoint. There are few of them</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/loot_open.png" alt="The inventory beside an opened army truck that holds a single bandage"></td>
-    <td width="50%"><img src="img/genex.png" alt="The two towers of Genex with violet growth on the concrete, on a cracked square between empty apartment blocks"></td>
-  </tr>
-  <tr>
-    <td>Sometimes all that is left is a bandage</td>
-    <td>Genex Tower, Belgrade</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/gas_station.png" alt="A gas station with a rusted roof over its pumps, beside a road and a kiosk"></td>
-    <td width="50%"><img src="img/kosmaj.png" alt="The Kosmaj monument, tall concrete fins on a hill among pines"></td>
-  </tr>
-  <tr>
-    <td>The gas station below Genex</td>
-    <td>The monument on Kosmaj</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/house.png" alt="A concrete house whose upper floor juts out over the ground floor, among pines by a road"></td>
-    <td width="50%"><img src="img/sutjeska.png" alt="The broken concrete wings of the Sutjeska monument, with an abandoned hotel behind them"></td>
-  </tr>
-  <tr>
-    <td>A house on the road to Kosmaj</td>
-    <td>The empty hotel at Sutjeska</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/kolasin.png" alt="The Memorial House in Kolašin, a row of sharp concrete roofs on a cracked square, with crates in front"></td>
-    <td width="50%"><img src="img/rudo.png" alt="Tall stepped apartment towers with broken windows beside a red brick house"></td>
-  </tr>
-  <tr>
-    <td>The Memorial House in Kolašin</td>
-    <td>Eastern City Gate, Belgrade</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/barutana.png" alt="The Barutana monument, a bundle of tall concrete blades above curved steps, among pines"></td>
-    <td width="50%"><img src="img/trebjesa.png" alt="The Trebjesa memorial, a great stone wheel on a round base, alone on bare rock"></td>
-  </tr>
-  <tr>
-    <td>The monument at Barutana</td>
-    <td>Trebjesa, a memorial. Nobody fights here</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/strzyga.png" alt="Two pale figures close in on the player on the street below the Eastern City Gate towers"></td>
-    <td width="50%"><img src="img/mora.png" alt="A dark violet figure stands before the player at the Memorial House, and the edges of the picture turn black"></td>
-  </tr>
-  <tr>
-    <td>Strzyga. She falls, and gets up as two</td>
-    <td>Mora walks through walls and brings a nightmare</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/ala.png" alt="At night, a marked cone on the ground in front of the Barutana monument shows where the gust will go"></td>
-    <td width="50%"><img src="img/karakondzula.png" alt="A horned creature clings to the back of the player on a road between pines, and the edges of the picture turn red"></td>
-  </tr>
-  <tr>
-    <td>Ala at Barutana. Get out of the cone</td>
-    <td>Karakondžula, on the road to Trebjesa</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/body.png" alt="The body of a beaten Upir, opened: a sniper rifle, a shotgun, a medkit and ammunition"></td>
-    <td width="50%"><img src="img/well.png" alt="The player at an open well among pines, with the prompt to drink"></td>
-  </tr>
-  <tr>
-    <td>What the Upir had on him</td>
-    <td>A well on the long road</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="img/night.png" alt="Zombies on a playground between apartment blocks at night, with warnings for hunger, exhaustion and fever"></td>
-    <td width="50%"><img src="img/crafting.png" alt="The workbench screen: recipes for clothes and bags, what a ranger coat needs, and where it will go"></td>
-  </tr>
-  <tr>
-    <td>Out too late</td>
-    <td>The workbench in the bunker</td>
+    <td>The forge turns scrap into iron, nails and wire</td>
   </tr>
 </table>
 
@@ -200,4 +152,4 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
 - **Playing together.** Two to four players. One can stay in the bunker while another is outside, and a friend can help you up if you go down.
 - **A price for dying.** Your things stay in a bag where you fell.
 
-All graphics and sounds are generated by scripts, with one palette of 32 colours. Nothing is downloaded or recorded.
+All graphics and sounds are generated by scripts. Nothing is downloaded or recorded.
