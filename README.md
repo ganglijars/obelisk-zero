@@ -42,6 +42,54 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
     <td>Seven guns and a bow</td>
   </tr>
   <tr>
+    <td width="50%"><img src="img/item_guns.webp" alt="Pictures of thirteen guns, a bow, an arrow, a rifle scope, a bayonet, a knife and a club"></td>
+    <td width="50%"><img src="img/item_gear.webp" alt="Pictures of five bags, coats, hats, a chain hood and vest, a helmet, an army vest, two shields and things to throw"></td>
+  </tr>
+  <tr>
+    <td>Guns as you find them, and as you rebuild them at the bench</td>
+    <td>Bags, clothes, armour, shields and things to throw</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/item_shield.webp" alt="By day in front of the bunker, the player holds a tall army shield against three zombies"></td>
+    <td width="50%"><img src="img/item_m53.webp" alt="At night the player fires a machine gun at a group of zombies, with a fire burning beside the kiosk"></td>
+  </tr>
+  <tr>
+    <td>A shield takes most of a blow, but only from the front</td>
+    <td>The M53 machine gun. Everybody hears it</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/item_fire.webp" alt="At night a group of zombies stands in flames in front of the bunker"></td>
+    <td width="50%"><img src="img/item_blast.webp" alt="At night a grenade goes off among zombies in front of the bunker"></td>
+  </tr>
+  <tr>
+    <td>A Molotov burns for eight seconds, with everybody on it</td>
+    <td>A hand grenade, three seconds later</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/strzyga.webp" alt="Two pale figures close in on the player on the street below the Eastern City Gate towers"></td>
+    <td width="50%"><img src="img/mora.webp" alt="A dark violet figure stands before the player at the Memorial House, and the edges of the picture turn black"></td>
+  </tr>
+  <tr>
+    <td>Strzyga. She falls, and gets up as two</td>
+    <td>Mora walks through walls and brings a nightmare</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/ala.webp" alt="A dotted cone on the ground in front of the Barutana monument shows where the gust will go"></td>
+    <td width="50%"><img src="img/karakondzula.webp" alt="A horned creature clings to the back of the player on a road between pines"></td>
+  </tr>
+  <tr>
+    <td>Ala at Barutana. Get out of the cone</td>
+    <td>Karakondžula, on the road to Trebjesa</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/body.webp" alt="The body of a beaten Upir, opened: a sniper rifle, a shotgun, a medkit and ammunition"></td>
+    <td width="50%"><img src="img/night.webp" alt="At night a crowd of zombies closes in on the player at the crossroads, near the last burning lamp"></td>
+  </tr>
+  <tr>
+    <td>What the Upir had on him</td>
+    <td>Out too late</td>
+  </tr>
+  <tr>
     <td width="50%"><img src="img/street.webp" alt="A village street with a ruined house, a well, a kiosk and a white car on the road"></td>
     <td width="50%"><img src="img/crossroads_night.webp" alt="A crossroads at night with a kiosk, a wrecked red bus and a clinic. One lamp still burns"></td>
   </tr>
@@ -56,6 +104,22 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
   <tr>
     <td>Walls and roof open up when you step inside</td>
     <td>A gas station</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/loot_bus.webp" alt="By day the player stands beside a wrecked red bus with a thin yellow line around it and the prompt to search it"></td>
+    <td width="50%"><img src="img/loot_truck.webp" alt="The player stands beside an army truck at an abandoned checkpoint, with the prompt to search it"></td>
+  </tr>
+  <tr>
+    <td>Buses, cars and luggage along the road can be searched</td>
+    <td>An army truck at an old checkpoint. There are few of them</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/loot_open.webp" alt="The inventory beside an opened army truck that holds a single bandage"></td>
+    <td width="50%"><img src="img/well.webp" alt="The player at an open well beside a ruined house, with the prompt to drink"></td>
+  </tr>
+  <tr>
+    <td>Sometimes all that is left is a bandage</td>
+    <td>Wells still have water</td>
   </tr>
   <tr>
     <td width="50%"><img src="img/genex.webp" alt="The two towers of Genex with violet growth on the concrete, beside a stepped apartment block"></td>
@@ -113,19 +177,35 @@ An isometric pixel-art survival game set in the Balkans, 35 years after the bomb
   </tr>
   <tr>
     <td width="50%"><img src="img/new_game.webp" alt="The new game page with a field for the seed"></td>
-    <td width="50%"><img src="img/thought.webp" alt="The player at the crossroads with a paper cloud above them. Stomach says: There is an old sandwich under that seat. I can feel it."></td>
+    <td width="50%"><img src="img/wake.webp" alt="A field by a road, by day: the player lies on the ground near a barn, with little health and an almost empty pack"></td>
   </tr>
   <tr>
     <td>Type any word, and a friend who types the same gets the same land</td>
-    <td>Now and then a part of you has something to say</td>
+    <td>You wake up outside, hurt, and remember nothing</td>
   </tr>
   <tr>
-    <td width="50%"><img src="img/equip.webp" alt="The inventory: the survivor with a rucksack, a rifle, a pistol and a crowbar, and the things in the pockets and the bag"></td>
-    <td width="50%"><img src="img/forge.webp" alt="The forge screen: nails, Rebro, barbed wire, metal sheets and iron ingots"></td>
+    <td width="50%"><img src="img/thought.webp" alt="The player at the crossroads with a paper cloud above them. Stomach says: There is an old sandwich under that seat. I can feel it."></td>
+    <td width="50%"><img src="img/thought_night.webp" alt="At night on an empty square, a cloud above the player. Memory says: There were so many windows here at night. You knew which one was yours."></td>
+  </tr>
+  <tr>
+    <td>Now and then a part of you has something to say</td>
+    <td>Memory nearly remembers</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/equip.webp" alt="The inventory: a helmet, an army vest and a rucksack on the body, a machine gun, a rebuilt rifle, a pistol, a club, a shield and a Molotov, and the things in the pockets and the pack"></td>
+    <td width="50%"><img src="img/crafting.webp" alt="The workbench screen: recipes for clothes and bags, what a ranger coat needs, and where it will go"></td>
   </tr>
   <tr>
     <td>Everything you carry takes up room and has a weight</td>
+    <td>The workbench in the bunker</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="img/forge.webp" alt="The forge screen: nails, Rebro, barbed wire, metal sheets and iron ingots"></td>
+    <td width="50%"><img src="img/door_night.webp" alt="The bunker at night, its door in the light of one lamp"></td>
+  </tr>
+  <tr>
     <td>The forge turns scrap into iron, nails and wire</td>
+    <td>The way home, if you make it back in time</td>
   </tr>
 </table>
 
